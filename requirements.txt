@@ -1,0 +1,6 @@
+telebot
+playwright
+instaloader
+beautifulsoup4
+yt-dlp
+requests
